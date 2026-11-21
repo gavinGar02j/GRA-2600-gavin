@@ -38,8 +38,8 @@ a:hover { color: #ff9810; }
 .wrapper {
   width: 100%;
   margin: 0 auto;
-  padding: 40px;
-  max-width: 800px;
+  padding: 80px;
+  max-width: 960px;
 }
 
 /* --- Header and nav --- */
@@ -243,7 +243,7 @@ p {display:flow-root;}
 .hamburger span {
   display: block;
   height: 3px;
-  background-color: #222222;
+  background-color: #009ce4;
   border-radius: 3px;
   transition: transform 0.3s ease, opacity 0.3s ease;
 }
@@ -261,6 +261,67 @@ p {display:flow-root;}
   transform: translateY(-9.5px) rotate(-45deg);
 }
 
+/* POP-UPS */
+.pop-thumb {
+  display: block;
+  width: 100%;
+  border: 5px solid #ff9810;
+  padding: 0;
+  background: #ff9810;
+  cursor: pointer;
+}
+
+.pop-up {
+  border: 10px solid #ff9810;
+  border-radius: 10px;
+  padding: 0;
+  background: transparent;
+}
+
+.pop-up::backdrop {
+  background: #009ce4;
+  opacity: 20%;
+}
+
+.pop-up img {
+  display: block;
+  max-width: 50vw;
+  max-height: 85vh;
+}
+
+  .pop-thumb {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.pop-button{background-color: #861616;
+  color: #f3cf04;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.pop-button:hover{background-color: #f3cf04;
+  color: #861616;
+  padding: 15px;
+  font-size: 16px;
+}
+.pop-info {
+  width: 80vw;
+  max-width: 700px;
+  padding: 40px;
+  border: 6px solid #ff9810;
+  background-color: #f3cf04;
+}
+
+.pop-info::backdrop {
+  background: #009ce4;
+  opacity: 20%;
+}
+
+
+
 /* MOBILE: 768px and narrower */
 @media (max-width: 768px) {
 
@@ -268,6 +329,8 @@ p {display:flow-root;}
   .site-header {
     justify-content: space-between;
     flex-wrap: wrap;
+    padding-left: 10px;
+    padding-right: 10px;
   }
 
   /* Show the hamburger */
@@ -371,7 +434,7 @@ textarea {
   width: 90%;
 }
 
-button {
+form button {
   display: block;
   margin-top: 20px;
   border-radius: 10px;
@@ -380,7 +443,7 @@ button {
   color: #f3cf04;
 }
 
-button:hover {
+form button:hover {
   background-color: #f3cf04;
   color: #861616;
 }

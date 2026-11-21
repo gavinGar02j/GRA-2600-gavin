@@ -59,52 +59,81 @@
   <!-- TEXT BLOCK: heading + paragraph -->
 
 <div class="wrapper">
+  <button class="pop-button" popovertarget="pop-intro">More about this piece</button>
+
+  <div id="pop-intro" class="pop-info" popover>
+  <h3>Preview of some of my works</h3>
+  <p>The images below showcase some works I've created for fun and required little effort.</p>
+  <button class="pop-close" popovertarget="pop-intro" popovertargetaction="hide">Exit</button>
+</div>
+
 <section class="card-grid">
 
   <div class="card">
+    <button class="pop-thumb" popovertarget="popwords">
     <img class="card-image" src="images/love_and_war.jpg" alt="Handmade font design">
+    </button>
     <h3 class="card-title">Typography</h3>
-    <p class="card-text">Preview of my typography work.</p>
-    <p><a href="typography.html">Typography</a></p>
+    <p class="card-text">Preview of my typography work. A three-line description made from a self-made font.</p>
+     <div id="popwords" class="pop-up" popover>
+    <img src="images/love_and_war.jpg" alt="Explore my typography work">
+  </div>
   </div>
   <div class="card">
+    <button class="pop-thumb" popovertarget="popfruit" >
     <img class="card-image" src="images/bowl.jpg" alt="Images of fruits cut and put together in a bowl">
+    </button>
     <h3 class="card-title">Illustration</h3>
-    <p class="card-text">Preview of my illustration work.</p>
-    <p><a href="illustration.html">Illustration</a></p>
+    <p class="card-text">Preview of my illustration work. An illustration of a fruit bowl with comical text.</p>
+
+      <div id="popfruit" class="pop-up" popover>
+    <img src="images/bowl.jpg" alt="Hand-lettered menu for a coffee shop">
+  </div>
   </div>
 
   <div class="card">
+    <button class="pop-thumb" popovertarget="popsea">
     <img class="card-image" src="images/pier.jpg" alt="Photoshopped image a large structure in the sea">
+    </button>
     <h3 class="card-title">Photoshop</h3>
-    <p class="card-text">Preview of my Photoshop work.</p>
-    <p><a href="photoshop.html">Photoshop</a></p>
+    <p class="card-text">Preview of my Photoshop work. A photoshopped image of a pier outlooking a large structure in the sea.</p>
+  <div id="popsea" class="pop-up" popover>
+    <img src="images/pier.jpg" alt="Hand-lettered menu for a coffee shop">
+  </div>
   </div>
 
 
   <div class="card">
+    <button class="pop-thumb" popovertarget="popdream">
     <img class="card-image" src="images/dreamcore.jpg" alt="You've been here before...">
+    </button>
     <h3 class="card-title">Miscellaneous</h3>
-    <p class="card-text">Preview of my miscellaneous work.</p>
-    <p><a href="misc.html">Miscellaneous</a></p>
+    <p class="card-text">Preview of my miscellaneous work. A edited image with a popular aesthetic and surreal theme.</p>
+    <div id="popdream" class="pop-up" popover>
+    <img src="images/dreamcore.jpg" alt="Hand-lettered menu for a coffee shop">
+  </div>
   </div>
 </section>
  <!-- IMAGES ARE PLACEHOLDERS -->
 
     <!-- LIST BLOCK: unordered -->
 <section class="text-block">
-    <h2 class="section-title">Software programs I use:</h2>
-  <ul>
+  <button class="pop-button" popovertarget="pop-software">Software programs</button>
+    <div id="pop-software" class="pop-info" popover>
+  <h3>Software Programs I Use</h3>
+  <p>Here are the software programs I frequently use for my design work:</p>
+      <ul>
     <li>Adobe Illustrator</li>
     <li>Adobe Photoshop</li>
     <li>Adobe InDesign</li>
     <li>Adobe After Effects</li>
     <li>Autodesk Maya</li>
   </ul>
+  <button class="pop-close" popovertarget="pop-software" popovertargetaction="hide">Exit</button>
+</div>
 
 </section>
-
-  </div>
+</div>
 </div>
 </main>
 
@@ -113,4 +142,3 @@
 
 </body>
 </html>
-
